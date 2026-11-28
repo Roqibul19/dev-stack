@@ -4,6 +4,7 @@ import Navbar from './components/Navbar'
 import Banner from './components/Banner'
 import Technologies from './components/Technologies'
 import YourStack from './components/YourStack'
+import Footer from './components/Footer'
 
 function App() {
   const [technologies, setTechnologies] = useState([])
@@ -56,6 +57,7 @@ function App() {
           <YourStack stack={stack} onRemove={handleRemove} onRemoveAll={handleRemoveAll} />
         </Technologies>
       </main>
+      <Footer />
       <ToastContainer position="top-right" autoClose={2000} newestOnTop />
     </>
   )
