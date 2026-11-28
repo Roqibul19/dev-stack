@@ -2,7 +2,7 @@
 
 **Dev Stack** is a React website that helps developers explore popular technologies and put together their own development stack. Browse frontend, backend, database, language, styling and DevOps tools, see each one's difficulty and rating, and add your picks to a personal **Your Stack** panel.
 
-🔗 **Live Site:** _add your live link here_
+🔗 **Live Site:** [dev-stack-mu-snowy.vercel.app](https://dev-stack-mu-snowy.vercel.app/)
 📦 **Repository:** [github.com/Roqibul19/dev-stack](https://github.com/Roqibul19/dev-stack)
 
 ---
