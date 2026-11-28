@@ -3,7 +3,7 @@
 **Dev Stack** is a React website that helps developers explore popular technologies and put together their own development stack. Browse frontend, backend, database, language, styling and DevOps tools, see each one's difficulty and rating, and add your picks to a personal **Your Stack** panel.
 
 🔗 **Live Site:** _add your live link here_
-📦 **Repository:** _add your GitHub link here_
+📦 **Repository:** [github.com/Roqibul19/dev-stack](https://github.com/Roqibul19/dev-stack)
 
 ---
 
@@ -29,7 +29,7 @@
 ## 🚀 Run Locally
 
 ```bash
-git clone <your-repo-link>
+git clone https://github.com/Roqibul19/dev-stack.git
 cd dev-stack
 npm install
 npm run dev
