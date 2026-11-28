@@ -32,8 +32,9 @@ const socials = [
   { label: 'LinkedIn', href: 'https://linkedin.com' },
 ]
 
+const year = new Date().getFullYear()
+
 const Footer = () => {
-  const year = new Date().getFullYear()
 
   return (
     <footer id="contact" className="border-t border-slate-100 bg-white">
@@ -59,8 +60,8 @@ const Footer = () => {
             </div>
           </div>
 
-          {groups.map((group) => (
-            <div key={group.title} className="lg:col-span-2 lg:first-of-type:col-start-7">
+          {groups.map((group, index) => (
+            <div key={group.title} className={`lg:col-span-2 ${index === 0 ? 'lg:col-start-7' : ''}`}>
               <h4 className="text-sm font-bold uppercase tracking-wider">{group.title}</h4>
               <ul className="mt-4 space-y-2.5">
                 {group.links.map((link) => (
