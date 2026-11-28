@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
+import { ToastContainer, toast } from 'react-toastify'
 import Navbar from './components/Navbar'
 import Banner from './components/Banner'
 import Technologies from './components/Technologies'
+import YourStack from './components/YourStack'
 
 function App() {
   const [technologies, setTechnologies] = useState([])
@@ -21,8 +23,22 @@ function App() {
   }, [])
 
   const handleAdd = (tech) => {
-    if (stack.some((item) => item.id === tech.id)) return
+    if (stack.some((item) => item.id === tech.id)) {
+      toast.warning(`${tech.name} is already in your stack!`)
+      return
+    }
     setStack([...stack, tech])
+    toast.success(`${tech.name} added to your stack`)
+  }
+
+  const handleRemove = (tech) => {
+    setStack(stack.filter((item) => item.id !== tech.id))
+    toast.info(`${tech.name} removed from your stack`)
+  }
+
+  const handleRemoveAll = () => {
+    setStack([])
+    toast.error('All technologies removed from your stack')
   }
 
   return (
@@ -36,8 +52,11 @@ function App() {
           error={error}
           stack={stack}
           onAdd={handleAdd}
-        />
+        >
+          <YourStack stack={stack} onRemove={handleRemove} onRemoveAll={handleRemoveAll} />
+        </Technologies>
       </main>
+      <ToastContainer position="top-right" autoClose={2000} newestOnTop />
     </>
   )
 }
